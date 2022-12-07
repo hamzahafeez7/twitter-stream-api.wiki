@@ -9,7 +9,7 @@ The following describe **high level requirements** for this application:
 * **Refine** data collected from Stream with lookup capability for given attributes e.g. users, mentions, hashtags etc.
 * **Log** all exceptions and failures for analysis
 
-Read the methodology page for **step-by-step phases of development** along with their **estimated timeline** and **future goals**
+Read the [methodology page](https://github.com/hamzahafeez7/twitter-stream-api/wiki/Methodology-&-Releases) for **step-by-step phases of development** along with their **estimated timeline** and **future goals**
 
 Feel free to provide your feedback on the project. 
 
