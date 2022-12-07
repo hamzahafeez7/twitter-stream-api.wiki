@@ -23,21 +23,26 @@ This is possible using Python libraries including Pandas, Matplotlib etc. to car
 * Feature 12 - Visualization - Drivers & Teams Mentions (ETA 18/12/2022)
 
 ## Phase 2 - Spark Managed Runtime 
+
 **Goal**: Serverless Processing using Sparked Structured Streaming with managed services stack of AWS Glue, Kinesis, S3, CloudWatch and Athena 
 
+**Releases and Timeline** 
 * Feature 0 - AWS Infra - Terraform AWS Connectivity IAM Roles, Policies (ETA - To be decided)
-* Feature 1 - AWS Infra - IAM Roles, Policies, KeyPair Definition 
+* Feature 1 - AWS Infra - IAM Roles and Policies Definition 
 * Feature 2 - AWS Infra - S3 Bucket, Kinesis Data Stream and Glue Deployment & Connectivity
 * Feature 3 - Twitter Stream Generator
 * Feature 4 - Spark Streaming for Twitter Stream Listener 
 * Feature 5 - Tweets to CSV - RAW Zone  
 * Feature 6 - Tweets to CSV - Refined Zone 
 * Feature 7 - Tweets to CSV - Aggregations
+* Feature 8 - Github Actions - CI to validate Unit Tests
+* Feature 9 - Github Actions - Continuous Deployment using Terraform for IaC and Spark Scripts
 
-* Feature 8 - Github Actions - CI to validate Unit Tests 
+## Phase 3 - Spark Runtime on ECS with Airflow 
+**Goal**: The goal of this phase is to host Spark Runtime on Docker containers and manage and orchestrate Spark workloads using Apache Airflow
 
+**Releases and Timeline** 
+Work in Progress
 
-## Phase 3 - Spark on EKS with MWAA Airflow
-**Goal**: 
 
 
