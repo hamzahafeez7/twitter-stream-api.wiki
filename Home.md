@@ -1,4 +1,4 @@
-**Twitter Stream API** is a Stream Analytic solution for collection of Twitter data via Stream API exposed by Twitter using **Python** Module i.e. Tweepy.
+**Twitter Stream API** is a Stream Analytics solution for collection of Twitter data via Stream API exposed by Twitter using **Python** Module i.e. Tweepy.
 
 The following describe **high level requirements** for this application:
 * **Consumes** Twitter Stream for a specified amount of time
