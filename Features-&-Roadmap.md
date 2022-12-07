@@ -22,14 +22,19 @@ This is possible using Python libraries including Pandas, Matplotlib etc. to car
 * Feature 11 - Visualization - Drivers & Teams by Followers (ETA 18/12/2022)
 * Feature 12 - Visualization - Drivers & Teams Mentions (ETA 18/12/2022)
 
-## Phase 2 - Spark Managed Deployment
-**Goal**: Serverless Processing using AWS Glue
-* Feature 0 - AWS Infra - Terraform connectivity with AWS Account (ETA - 4/12/2022) - DONE 
-* Feature 
-* Feature 
-* Feature 
-* Feature 
+## Phase 2 - Spark Managed Runtime 
+**Goal**: Serverless Processing using Sparked Structured Streaming with managed services stack of AWS Glue, Kinesis, S3, CloudWatch and Athena 
 
+* Feature 0 - AWS Infra - Terraform AWS Connectivity IAM Roles, Policies (ETA - To be decided)
+* Feature 1 - AWS Infra - IAM Roles, Policies, KeyPair Definition 
+* Feature 2 - AWS Infra - S3 Bucket, Kinesis Data Stream and Glue Deployment & Connectivity
+* Feature 3 - Twitter Stream Generator
+* Feature 4 - Spark Streaming for Twitter Stream Listener 
+* Feature 5 - Tweets to CSV - RAW Zone  
+* Feature 6 - Tweets to CSV - Refined Zone 
+* Feature 7 - Tweets to CSV - Aggregations
+
+* Feature 8 - Github Actions - CI to validate Unit Tests 
 
 
 ## Phase 3 - Spark on EKS with MWAA Airflow
