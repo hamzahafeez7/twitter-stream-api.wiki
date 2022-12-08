@@ -8,20 +8,20 @@ This is possible using Python libraries including Pandas, Matplotlib etc. to car
 **Start Date** - 04/12/2022 ((DD/MM/YYY)
 
 **Releases and Timeline** 
-* Feature 0 - Connectivity with Twitter Application (ETA - 4/12/2022) - DONE 
-* Feature 1 - Enable timed streaming (ETA - 5/12/2022) - DONE 
-* Feature 2 - Tweets to CSV - RAW File (ETA - 6/12/2022) - DONE 
-* Feature 3 - Error Logging for Analysis (ETA - 7/12/2022) - WIP
-* Feature 4 - Unit Tests Integrations (ETA 8/12/2022)
-* Feature 5 - Tweets to CSV - Cleaned Data File (ETA - 10/12/2022)
-* Feature 6 - Tweets to CSV - Drivers Aggregation (ETA - 11/12/2022)
-* Feature 7 - Tweets to CSV - Team Names Aggregated by Mentions & Drivers (ETA - 11/12/2022)
-* Feature 8- Tweets to CSV - Country Aggregation (ETA - 11/12/2022)
-* Feature 9 - Github Actions - CI to validate Unit Tests (ETA 14/12/2022)
-* Feature 10 - Tweets to CSV - Collect Visualization Metrics (ETA 17/12/2022)
-* Feature 11 - Visualization - Drivers & Teams by Followers (ETA 18/12/2022)
-* Feature 12 - Visualization - Drivers & Teams Mentions (ETA 18/12/2022)
-* Feature 13 - Add E2E HowTo Documentation (ETA 20/12/2022)
+* Feature 000 - Connectivity with Twitter Application (ETA - 4/12/2022) - DONE 
+* Feature 001 - Enable timed streaming (ETA - 5/12/2022) - DONE 
+* Feature 002 - Tweets to CSV - RAW File (ETA - 6/12/2022) - DONE 
+* Feature 003 - Error Logging for Analysis (ETA - 7/12/2022) - WIP
+* Feature 004 - Unit Tests Integrations (ETA 8/12/2022)
+* Feature 005 - Tweets to CSV - Cleaned Data File (ETA - 10/12/2022)
+* Feature 006 - Tweets to CSV - Drivers Aggregation (ETA - 11/12/2022)
+* Feature 007 - Tweets to CSV - Team Names Aggregated by Mentions & Drivers (ETA - 11/12/2022)
+* Feature 008- Tweets to CSV - Country Aggregation (ETA - 11/12/2022)
+* Feature 009 - Github Actions - CI to validate Unit Tests (ETA 14/12/2022)
+* Feature 010 - Tweets to CSV - Collect Visualization Metrics (ETA 17/12/2022)
+* Feature 011 - Visualization - Drivers & Teams by Followers (ETA 18/12/2022)
+* Feature 012 - Visualization - Drivers & Teams Mentions (ETA 18/12/2022)
+* Feature 013 - Add E2E HowTo Documentation (ETA 20/12/2022)
 
 ## Phase 2 - Spark Managed Runtime 
 
