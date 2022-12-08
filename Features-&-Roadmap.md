@@ -11,7 +11,7 @@ This is possible using Python libraries including Pandas, Matplotlib etc. to car
 * Feature 0 - Connectivity with Twitter Application (ETA - 4/12/2022) - DONE 
 * Feature 1 - Enable timed streaming (ETA - 5/12/2022) - DONE 
 * Feature 2 - Tweets to CSV - RAW File (ETA - 6/12/2022) - DONE 
-* Feature 3 - Error Logging for Analysis (ETA - 7/12/2022) - DONE
+* Feature 3 - Error Logging for Analysis (ETA - 7/12/2022) - WIP
 * Feature 4 - Unit Tests Integrations (ETA 8/12/2022)
 * Feature 5 - Tweets to CSV - Cleaned Data File (ETA - 10/12/2022)
 * Feature 6 - Tweets to CSV - Drivers Aggregation (ETA - 11/12/2022)
@@ -21,22 +21,24 @@ This is possible using Python libraries including Pandas, Matplotlib etc. to car
 * Feature 10 - Tweets to CSV - Collect Visualization Metrics (ETA 17/12/2022)
 * Feature 11 - Visualization - Drivers & Teams by Followers (ETA 18/12/2022)
 * Feature 12 - Visualization - Drivers & Teams Mentions (ETA 18/12/2022)
+* Feature 13 - Add E2E HowTo Documentation (ETA 20/12/2022)
 
 ## Phase 2 - Spark Managed Runtime 
 
 **Goal**: Serverless Processing using Sparked Structured Streaming with managed services stack of AWS Glue, Kinesis, S3, CloudWatch and Athena 
 
 **Releases and Timeline** 
-* Feature 0 - AWS Infra - Terraform AWS Connectivity IAM Roles, Policies (ETA - To be decided)
-* Feature 1 - AWS Infra - IAM Roles and Policies Definition 
-* Feature 2 - AWS Infra - S3 Bucket, Kinesis Data Stream and Glue Deployment & Connectivity
-* Feature 3 - Twitter Stream Generator
-* Feature 4 - Spark Streaming for Twitter Stream Listener 
-* Feature 5 - Tweets to CSV - RAW Zone  
-* Feature 6 - Tweets to CSV - Refined Zone 
-* Feature 7 - Tweets to CSV - Aggregations
-* Feature 8 - Github Actions - CI to validate Unit Tests
-* Feature 9 - Github Actions - Continuous Deployment using Terraform for IaC and Spark Scripts
+* Feature 0 - AWS Infra - Terraform AWS Connectivity IAM Roles, Policies (ETA - TBD)
+* Feature 1 - AWS Infra - IAM Roles and Policies Definition (ETA - TBD)
+* Feature 2 - AWS Infra - S3 Bucket, Kinesis Data Stream and Glue Deployment & Connectivity (ETA - TBD)
+* Feature 3 - Twitter Stream Generator (ETA - TBD)
+* Feature 4 - Spark Streaming for Twitter Stream Listener (ETA - TBD)
+* Feature 5 - Tweets to CSV - RAW Zone  (ETA - TBD)
+* Feature 6 - Tweets to CSV - Refined Zone (ETA - TBD)
+* Feature 7 - Tweets to CSV - Aggregations (ETA - TBD)
+* Feature 8 - Github Actions - CI to validate Unit Tests (ETA - TBD)
+* Feature 9 - Github Actions - Continuous Deployment using Terraform for IaC and Spark Scripts (ETA - TBD)
+* Feature 10 - Add E2E HowTo Documentation (ETA 20/12/2022)
 
 ## Phase 3 - Spark Runtime on ECS with Airflow 
 **Goal**: The goal of this phase is to host Spark Runtime on Docker containers and manage and orchestrate Spark workloads using Apache Airflow
